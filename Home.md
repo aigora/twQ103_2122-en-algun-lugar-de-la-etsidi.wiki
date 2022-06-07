@@ -57,6 +57,21 @@ do {
 } while (comparacion != 0);
 ```
 
+Para conseguir dicho alimento se debe introducir el precio sin IVA para pagarlo con IVA.
+
+```
+do {
+        printf("Para conseguir la manzana se debe pagar con el IVA incluido. En el cartel pone que el precio de la manzana es de 0'20€.\n");
+        printf("Introducir el valor de la manzana para saber cuanto vale con IVA: ");
+        scanf("%f", &precio);
+        if (precio > 0) {
+            iva_perct = 0.21;
+
+            printf("El precio de %f euros con IVA es: %f euros\n", precio, precio_con_iva(precio, iva_perct));
+        }
+    } while (precio < 0);
+```
+
 Cuando se consigue el alimento, los jugadores tendrán que dirigirse hacia la puerta para salir de la ETSIDI. Pero no será tan fácil porque tendrán que resolver un tercer acertijo que les permita conseguir la llave. Esto se resuelve mediante diferentes preguntas cuyas soluciones se guardan en un vector cadena. En este acertijo, se resuelva correctamente o no, se pasará a la siguiente prueba.
 
 ```
