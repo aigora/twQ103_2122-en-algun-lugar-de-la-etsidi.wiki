@@ -28,7 +28,7 @@ switch(opcion) {
         return 0;
 
 }
-```
+´´´
 
 Se situará al jugador o jugadores en una de las plantas de la ETSIDI. Para averiguar cual es se tendrá que resolver una operación matemática que se comprobará si es correcta o no mediante un do-while.
 
